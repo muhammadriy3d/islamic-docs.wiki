@@ -7,4 +7,4 @@
 ### Get in touch
 > [Instagram](https://www.instagram.com/muhamadriy3d/) <br>
 > [Join The Community](https://github.com/truprox) <br>
-> [Community](https://github.com/truprox/discussions) <br>
+> [Community](https://github.com/orgs/truprox/discussions) <br>
