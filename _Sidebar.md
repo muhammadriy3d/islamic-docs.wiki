@@ -5,4 +5,6 @@
 > [About](https://github.com/muhammadriy3d/you-never-knew-islam/wiki) <br>
 
 ### Get in touch
-> [Instagram](https://www.instagram.com/muhamadriy3d/)
+> [Instagram](https://www.instagram.com/muhamadriy3d/) <br>
+> [Join The Community](https://github.com/truprox) <br>
+> [Community](https://github.com/truprox/discussions) <br>
